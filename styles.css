@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #f0f0f0;
+  font-family: "DM Mono", sans-serif;
+  cursor:context-menu;
+}
+
+
+/* font-family: "Barlow Condensed", sans-serif; */
+.container {
+  position: relative;
+  width: 100vw;
+  height: 100svh;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 4em;
+  overflow: hidden;
+}
+
+.anime-text {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: justify;
+  -webkit-font-smooting: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.anime-header {
+    letter-spacing: -0.1em;
+  font-size: 8vw;
+  font-weight: 400;
+}
+
+.word {
+  position: relative;
+  margin-right: 0.75em;
+  margin-bottom: 0.5em;
+  display: inline-block;
+  will-change: trasform;
+}
+
+.letter {
+  position: relative;
+  display: inline-block;
+  will-change: transform;
+}
